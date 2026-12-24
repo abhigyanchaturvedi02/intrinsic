@@ -36,7 +36,7 @@ src/
   dcf.ts        valuation, reverse solve, tornado, grid, simulation (pure functions)
   dcf.test.ts   10 tests, including a check against the Gordon growth formula
   model.ts      fields, limits, link encoding, Indian number formatting
-  charts.tsx    hand-written SVG charts, no chart library
+  charts.tsx    SVG charts, no chart library
   App.tsx       state and layout
 ```
 
