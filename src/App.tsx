@@ -193,7 +193,7 @@ export function App() {
           </div>
         </div>
       </main>
-      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. A model of your assumptions, not investment advice. <a href="https://github.com/abhigyanchaturvedi02/intrinsic">Source</a></footer>
+      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. A model of your assumptions, not investment advice. <a href="https://github.com/abhigyanchaturvedi02/intrinsic">Source</a> · <a href="privacy/">Privacy</a></footer>
     </>
   );
 }
